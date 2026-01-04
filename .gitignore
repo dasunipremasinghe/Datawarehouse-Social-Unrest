@@ -1,0 +1,21 @@
+# --- Secrets ---
+**/.env
+**/service_account*.json
+**/*service_account*.json
+**/*credentials*.json
+
+# --- Python ---
+**/venv/
+**/.venv/
+**/__pycache__/
+**/*.pyc
+
+# --- Data / temp outputs ---
+**/temp_parquet/
+**/*.parquet
+**/*.csv
+**/*.zip
+
+# --- OS ---
+.DS_Store
+Thumbs.db
